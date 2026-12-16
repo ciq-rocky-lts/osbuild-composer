@@ -25,7 +25,7 @@ It is compatible with composer-cli and cockpit-composer clients.
 }
 
 Name:                 osbuild-composer
-Release:              3.1%{?dist}.rocky.0.6
+Release:              3.2%{?dist}.rocky.0.6
 Summary:              An image building service based on osbuild
 
 # osbuild-composer doesn't have support for building i686 and armv7hl images
@@ -477,6 +477,9 @@ Integration tests to be run on a pristine-dedicated system to test the osbuild-c
 %endif
 
 %changelog
+* Tue Dec 15 2026 Jason Rodriguez <jrodriguez@ciq.com> - 132.2-3.2.rocky.0.6
+- Rebuild against golang 1.27.4-1 (toolchain CVE; no source change)
+
 * Wed Nov 11 2026 Jason Rodriguez <jrodriguez@ciq.com> - 132.2-3.1.rocky.0.6
 - Rebuild against golang 1.26.7 (toolchain CVE; no source change)
 
